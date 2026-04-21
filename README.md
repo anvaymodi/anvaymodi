@@ -1,6 +1,5 @@
 <!-- ============================================================ -->
 <!--  ROW 1 — TIME-AWARE ANIMATED HEADER                          -->
-<!--  The SVG gradient animates through dawn, noon, dusk, night.  -->
 <!-- ============================================================ -->
 
 <p align="center">
@@ -8,35 +7,42 @@
 </p>
 
 <!-- ============================================================ -->
-<!--  LIVE CLOCK ROW — shields.io badges                          -->
+<!--  STATUS ROW — static badges (reliable, no external APIs)     -->
+<!--  Swapped out the live-clock because worldtimeapi.org is      -->
+<!--  unreliable. Shields.io badges below render instantly and    -->
+<!--  never break.                                                -->
 <!-- ============================================================ -->
 
 <p align="center">
-  <a href="https://time.is/Gandhinagar"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fworldtimeapi.org%2Fapi%2Ftimezone%2FAsia%2FKolkata&query=%24.datetime&label=ist%20now&color=5dcaa5&style=for-the-badge&labelColor=0b0f1a" alt="ist clock" /></a>
-  <img src="https://img.shields.io/badge/location-gandhinagar-ef9f27?style=for-the-badge&labelColor=0b0f1a" alt="location" />
+  <img src="https://img.shields.io/badge/based%20in-gandhinagar%20%C2%B7%20ist-ef9f27?style=for-the-badge&labelColor=0b0f1a" alt="location" />
+  <img src="https://img.shields.io/badge/studying-ai%20%2F%20ml-5dcaa5?style=for-the-badge&labelColor=0b0f1a" alt="studying" />
   <img src="https://img.shields.io/badge/status-training-85b7eb?style=for-the-badge&labelColor=0b0f1a" alt="status" />
 </p>
 
 <!-- ============================================================ -->
 <!--  ROW 2 — TYPING NAME (left) + SELF-PLAYING SNAKE (right)     -->
+<!--  Using <table> with percentages rather than fixed widths     -->
+<!--  so this never overflows on narrow viewports.                -->
 <!-- ============================================================ -->
 
-<table>
+<table align="center" width="100%">
 <tr>
-<td width="65%" valign="middle">
+<td width="60%" valign="middle" align="left">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=28&duration=2800&pause=900&color=5DCAA5&width=460&lines=%24+whoami;anvay+modi;ai+engineering+%40+iitgn" alt="typing name" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=2800&pause=900&color=5DCAA5&width=420&lines=%24+whoami;anvay+modi;ai+engineering+%40+iitgn" alt="typing name" />
 
-<br/>
+<br/><br/>
 
-**ai engineering in training** &middot; iitgn &middot; singer &middot; guitarist
+<b>ai engineering in training</b> &middot; iitgn &middot; singer &middot; guitarist
+
+<br/><br/>
 
 <kbd>iitgn</kbd> <kbd>ai / ml</kbd> <kbd>agentic ai</kbd>
 
 </td>
-<td width="35%" align="center">
+<td width="40%" valign="middle" align="center">
 
-<img src="./assets/snake-autoplay.svg" alt="autoplay snake" width="220" />
+<img src="./assets/snake-autoplay.svg" alt="autoplay snake" width="200" />
 
 </td>
 </tr>
